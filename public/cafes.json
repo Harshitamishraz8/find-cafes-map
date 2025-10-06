@@ -1,0 +1,9 @@
+[
+  { "name": "Blue Mug Cafe", "lat": 28.6135, "lng": 77.2091, "address": "Connaught Place" },
+  { "name": "Coffee Culture", "lat": 28.612, "lng": 77.208, "address": "Barakhamba Road" },
+  { "name": "Choco Beans Cafe", "lat": 28.614, "lng": 77.21, "address": "Janpath Market" },
+  { "name": "Cafe Mocha Magic", "lat": 28.615, "lng": 77.212, "address": "KG Marg" },
+  { "name": "The Brew Room", "lat": 28.616, "lng": 77.213, "address": "CP Lane 3" },
+  { "name": "Latte Lounge", "lat": 28.617, "lng": 77.214, "address": "Central Park" },
+  { "name": "Urban Beans", "lat": 28.618, "lng": 77.215, "address": "Rajiv Chowk" }
+]
