@@ -30,7 +30,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone or Download the Project
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Harshitamishraz8/find-cafes-map.git
 cd find-cafes-map
 ```
 
